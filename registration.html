@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <meta content="Meidy Kusdianto — Information Systems student and personal portfolio." name="description"/>
+        <title>Registration | Meidy Kusdianto</title>
+        <link href="assets/images/favicon.svg" rel="icon" type="image/svg+xml"/>
+        <link href="assets/css/tailwind.css" rel="stylesheet"/>
+        <link href="assets/css/style.css" rel="stylesheet"/>
+        <script defer="" src="assets/js/main.js"></script>
+        <script defer="" src="assets/js/registration.js"></script>
+    </head>
+    <body class="flex min-h-screen flex-col bg-surface text-ink antialiased">
+        <a class="skip-link" href="#main">Skip to content</a>
+        <header class="site-header sticky top-0 z-30 bg-deep text-white">
+            <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8">
+                <a aria-label="Meiii, home" class="brand-mark" href="index.html">Me<span>iii</span>.</a>
+                <button
+                    aria-controls="nav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                    class="rounded-md border border-sky-light p-2 lg:hidden"
+                    id="menu-toggle"
+                    type="button"
+                >
+                    <svg aria-hidden="true" fill="none" height="24" viewbox="0 0 24 24" width="24">
+                        <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+                    </svg>
+                </button>
+                <nav
+                    aria-label="Main navigation"
+                    class="site-nav hidden w-full flex-col gap-3 lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-6"
+                    id="nav"
+                >
+                    <a class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light" href="index.html">Home</a>
+                    <a class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light" href="about.html">About Me</a>
+                    <a
+                        class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light"
+                        href="portfolio.html"
+                    >
+                        Portfolio
+                    </a>
+                    <a class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light" href="grade.html">Grades</a>
+                    <a
+                        aria-current="page"
+                        class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light nav-active"
+                        href="registration.html"
+                    >
+                        Registration
+                    </a>
+                    <a
+                        class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light"
+                        href="myHoliday.html"
+                    >
+                        My Holiday
+                    </a>
+                    <a class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light" href="contact.html">Contact</a>
+                </nav>
+            </div>
+        </header>
+        <main class="flex-1" id="main">
+            <div class="page-band">
+                <section class="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-12 page-intro">
+                    <p class="mb-3 text-xs font-bold uppercase tracking-[.2em] text-accent eyebrow">Student form</p>
+                    <h1 class="text-4xl font-bold tracking-tight text-deep sm:text-5xl">Registration</h1>
+                    <p class="mt-4 max-w-2xl text-base leading-7 text-secondary">Practice registration with the UNAI input rules.</p>
+                </section>
+            </div>
+            <section class="mx-auto grid max-w-6xl items-start gap-6 px-5 sm:px-8 lg:grid-cols-[1.5fr_1fr]">
+                <div class="rounded-xl border border-line bg-panel p-5 shadow-sm sm:p-6">
+                    <h2 class="text-xl font-bold text-deep">Student information</h2>
+                    <p class="mt-2 text-sm text-secondary">All fields are required. Use fictional data.</p>
+                    <form autocomplete="off" class="mt-6 space-y-5" id="registration-form" method="post" novalidate="">
+                        <div class="grid gap-4 sm:grid-cols-2">
+                            <div>
+                                <label class="block text-sm font-semibold text-ink" for="first-name">First Name</label>
+                                <input
+                                    aria-describedby="first-name-error"
+                                    class="mt-2 w-full rounded-lg border border-line-strong bg-panel px-4 py-3 text-sm text-deep transition focus:border-accent focus:ring-2 focus:ring-accent-soft"
+                                    id="first-name"
+                                    maxlength="40"
+                                    name="first-name"
+                                    placeholder="First name"
+                                    required=""
+                                    type="text"
+                                />
+                                <p aria-live="polite" class="mt-1 text-xs text-error" id="first-name-error"></p>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-ink" for="last-name">Last Name</label>
+                                <input
+                                    aria-describedby="last-name-error"
+                                    class="mt-2 w-full rounded-lg border border-line-strong bg-panel px-4 py-3 text-sm text-deep transition focus:border-accent focus:ring-2 focus:ring-accent-soft"
+                                    id="last-name"
+                                    maxlength="40"
+                                    name="last-name"
+                                    placeholder="Last name"
+                                    required=""
+                                    type="text"
+                                />
+                                <p aria-live="polite" class="mt-1 text-xs text-error" id="last-name-error"></p>
+                            </div>
+                        </div>
+                        <div class="grid gap-4 sm:grid-cols-2">
+                            <div>
+                                <label class="block text-sm font-semibold text-ink" for="nim">NIM</label>
+                                <input
+                                    aria-describedby="nim-error"
+                                    class="mt-2 w-full rounded-lg border border-line-strong bg-panel px-4 py-3 text-sm text-deep transition focus:border-accent focus:ring-2 focus:ring-accent-soft"
+                                    id="nim"
+                                    inputmode="numeric"
+                                    maxlength="7"
+                                    name="nim"
+                                    placeholder="e.g. 2582001"
+                                    required=""
+                                    type="text"
+                                />
+                                <p aria-live="polite" class="mt-1 text-xs text-error" id="nim-error"></p>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-ink" for="phone">Phone Number</label>
+                                <input
+                                    aria-describedby="phone-error"
+                                    class="mt-2 w-full rounded-lg border border-line-strong bg-panel px-4 py-3 text-sm text-deep transition focus:border-accent focus:ring-2 focus:ring-accent-soft"
+                                    id="phone"
+                                    inputmode="numeric"
+                                    maxlength="15"
+                                    name="phone"
+                                    placeholder="Digits only"
+                                    required=""
+                                    type="tel"
+                                />
+                                <p aria-live="polite" class="mt-1 text-xs text-error" id="phone-error"></p>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-ink" for="email">Email</label>
+                            <input
+                                aria-describedby="email-error"
+                                class="mt-2 w-full rounded-lg border border-line-strong bg-panel px-4 py-3 text-sm text-deep transition focus:border-accent focus:ring-2 focus:ring-accent-soft"
+                                id="email"
+                                name="email"
+                                placeholder="example@unai.edu"
+                                required=""
+                                type="email"
+                            />
+                            <p aria-live="polite" class="mt-1 text-xs text-error" id="email-error"></p>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-ink" for="password">Password</label>
+                            <input
+                                aria-describedby="password-error"
+                                autocomplete="new-password"
+                                class="mt-2 w-full rounded-lg border border-line-strong bg-panel px-4 py-3 text-sm text-deep transition focus:border-accent focus:ring-2 focus:ring-accent-soft"
+                                id="password"
+                                maxlength="16"
+                                placeholder="8–16 letters and numbers"
+                                required=""
+                                type="password"
+                            />
+                            <p aria-live="polite" class="mt-1 text-xs text-error" id="password-error"></p>
+                        </div>
+                        <label class="flex items-center gap-2 text-sm text-secondary">
+                            <input id="show-password" type="checkbox"/> Show password
+                        </label>
+                        <div class="flex flex-wrap gap-3">
+                            <button
+                                class="rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white transition hover:bg-accent-hover focus-visible:outline-accent"
+                                type="submit"
+                            >
+                                Submit
+                            </button>
+                            <button
+                                class="rounded-lg border border-line-strong px-5 py-3 text-sm font-semibold text-ink transition hover:border-accent hover:text-accent"
+                                type="reset"
+                            >
+                                Reset
+                            </button>
+                        </div>
+                        <p class="text-sm text-secondary" id="registration-status" role="status"></p>
+                    </form>
+                </div>
+                <aside class="rounded-xl border border-line bg-panel p-5 shadow-sm sm:p-6">
+                    <h2 class="text-xl font-bold text-deep">Requirements</h2>
+                    <dl class="mt-5 space-y-4 text-sm">
+                        <div>
+                            <dt class="font-semibold">Name</dt>
+                            <dd class="mt-1 text-secondary">Up to 40 characters each.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-semibold">NIM &amp; phone</dt>
+                            <dd class="mt-1 text-secondary">Digits only; up to 7 and 15 digits, respectively.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-semibold">Email</dt>
+                            <dd class="mt-1 text-secondary">@unai.edu; letters, numbers and periods before @.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-semibold">Password</dt>
+                            <dd class="mt-1 text-secondary">
+                                8–16 characters, uppercase and lowercase letters, at least one number, no symbols or spaces.
+                            </dd>
+                        </div>
+                    </dl>
+                    <p class="mt-6 rounded-lg bg-soft p-4 text-sm text-secondary">
+                        Front-end demo only. No account is created and no password is stored or sent.
+                    </p>
+                </aside>
+            </section>
+        </main>
+        <footer class="site-footer mt-12 bg-deep text-white">
+            <div class="mx-auto max-w-6xl px-5 py-7 text-center sm:px-8">
+                <p class="text-xs text-sky-pale">© <span id="year">2026</span> Meidy Kusdianto</p>
+            </div>
+        </footer>
+    </body>
+</html>

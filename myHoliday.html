@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <meta content="Meidy Kusdianto — Information Systems student and personal portfolio." name="description"/>
+        <title>Activities | Meidy Kusdianto</title>
+        <link href="assets/images/favicon.svg" rel="icon" type="image/svg+xml"/>
+        <link href="assets/css/tailwind.css" rel="stylesheet"/>
+        <link href="assets/css/style.css" rel="stylesheet"/>
+        <script defer="" src="assets/js/main.js"></script>
+    </head>
+    <body class="flex min-h-screen flex-col bg-surface text-ink antialiased">
+        <a class="skip-link" href="#main">Skip to content</a>
+        <header class="site-header sticky top-0 z-30 bg-deep text-white">
+            <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8">
+                <a aria-label="Meiii, home" class="brand-mark" href="index.html">Me<span>iii</span>.</a>
+                <button
+                    aria-controls="nav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                    class="rounded-md border border-sky-light p-2 lg:hidden"
+                    id="menu-toggle"
+                    type="button"
+                >
+                    <svg aria-hidden="true" fill="none" height="24" viewbox="0 0 24 24" width="24">
+                        <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+                    </svg>
+                </button>
+                <nav
+                    aria-label="Main navigation"
+                    class="site-nav hidden w-full flex-col gap-3 lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-6"
+                    id="nav"
+                >
+                    <a class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light" href="index.html">Home</a>
+                    <a class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light" href="about.html">About Me</a>
+                    <a
+                        class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light"
+                        href="portfolio.html"
+                    >
+                        Portfolio
+                    </a>
+                    <a class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light" href="grade.html">Grades</a>
+                    <a
+                        class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light"
+                        href="registration.html"
+                    >
+                        Registration
+                    </a>
+                    <a
+                        aria-current="page"
+                        class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light nav-active"
+                        href="myHoliday.html"
+                    >
+                        My Holiday
+                    </a>
+                    <a class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light" href="contact.html">Contact</a>
+                </nav>
+            </div>
+        </header>
+        <main class="flex-1" id="main">
+            <div class="page-band">
+                <section class="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-12 page-intro">
+                    <p class="mb-3 text-xs font-bold uppercase tracking-[.2em] text-accent eyebrow">Photo gallery</p>
+                    <h1 class="text-4xl font-bold tracking-tight text-deep sm:text-5xl">Holiday activities</h1>
+                    <p class="mt-4 max-w-2xl text-base leading-7 text-secondary">A few moments from church and youth activities in Kuala Kapuas.</p>
+                </section>
+            </div>
+            <section class="mx-auto max-w-6xl px-5 sm:px-8">
+                <div class="mb-6"></div>
+                <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                    <article class="overflow-hidden rounded-xl border border-line bg-panel shadow-sm">
+                        <a href="assets/images/holiday1.jpg" rel="noopener noreferrer" target="_blank">
+                            <img alt="Worship service" class="aspect-[4/3] w-full object-cover transition hover:opacity-90" loading="lazy" src="assets/images/holiday1.jpg"/>
+                        </a>
+                        <div class="p-5">
+                            <h2 class="font-bold">Worship service</h2>
+                            <p class="mt-2 text-sm text-secondary">Joining the congregation for worship.</p>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-xl border border-line bg-panel shadow-sm">
+                        <a href="assets/images/holiday2.jpg" rel="noopener noreferrer" target="_blank">
+                            <img alt="After Sabbath service" class="aspect-[4/3] w-full object-cover transition hover:opacity-90" loading="lazy" src="assets/images/holiday2.jpg"/>
+                        </a>
+                        <div class="p-5">
+                            <h2 class="font-bold">After Sabbath service</h2>
+                            <p class="mt-2 text-sm text-secondary">A group photo with friends.</p>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-xl border border-line bg-panel shadow-sm">
+                        <a href="assets/images/holiday3.jpg" rel="noopener noreferrer" target="_blank">
+                            <img alt="Warm moments at home" class="aspect-[4/3] w-full object-cover transition hover:opacity-90" loading="lazy" src="assets/images/holiday3.jpg"/>
+                        </a>
+                        <div class="p-5">
+                            <h2 class="font-bold">Warm moments at home</h2>
+                            <p class="mt-2 text-sm text-secondary">A memorable moment at home.</p>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-xl border border-line bg-panel shadow-sm">
+                        <a href="assets/images/holiday4.jpg" rel="noopener noreferrer" target="_blank">
+                            <img alt="Youth outdoor gathering" class="aspect-[4/3] w-full object-cover transition hover:opacity-90" loading="lazy" src="assets/images/holiday4.jpg"/>
+                        </a>
+                        <div class="p-5">
+                            <h2 class="font-bold">Youth outdoor gathering</h2>
+                            <p class="mt-2 text-sm text-secondary">Sharing time with young people in nature.</p>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-xl border border-line bg-panel shadow-sm">
+                        <a href="assets/images/holiday5.jpg" rel="noopener noreferrer" target="_blank">
+                            <img alt="Serving at the podium" class="aspect-[4/3] w-full object-cover transition hover:opacity-90" loading="lazy" src="assets/images/holiday5.jpg"/>
+                        </a>
+                        <div class="p-5">
+                            <h2 class="font-bold">Serving at the podium</h2>
+                            <p class="mt-2 text-sm text-secondary">Taking part in the Sabbath in Kuala Kapuas.</p>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-xl border border-line bg-panel shadow-sm">
+                        <a href="assets/images/holiday6.jpg" rel="noopener noreferrer" target="_blank">
+                            <img alt="Mission program" class="aspect-[4/3] w-full object-cover transition hover:opacity-90" loading="lazy" src="assets/images/holiday6.jpg"/>
+                        </a>
+                        <div class="p-5">
+                            <h2 class="font-bold">Mission program</h2>
+                            <p class="mt-2 text-sm text-secondary">A group photo after the program.</p>
+                        </div>
+                    </article>
+                    <article class="overflow-hidden rounded-xl border border-line bg-panel shadow-sm">
+                        <a href="assets/images/holiday7.jpg" rel="noopener noreferrer" target="_blank">
+                            <img alt="Vesper program" class="aspect-[4/3] w-full object-cover transition hover:opacity-90" loading="lazy" src="assets/images/holiday7.jpg"/>
+                        </a>
+                        <div class="p-5">
+                            <h2 class="font-bold">Vesper program</h2>
+                            <p class="mt-2 text-sm text-secondary">Smiles after the Vesper program.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer mt-12 bg-deep text-white">
+            <div class="mx-auto max-w-6xl px-5 py-7 text-center sm:px-8">
+                <p class="text-xs text-sky-pale">© <span id="year">2026</span> Meidy Kusdianto</p>
+            </div>
+        </footer>
+    </body>
+</html>

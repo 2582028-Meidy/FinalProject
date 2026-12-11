@@ -1,0 +1,440 @@
+/* Small visual details; Tailwind controls the layouts and responsive utilities. */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button, select {
+    cursor: pointer;
+}
+
+input[type="checkbox"], input[type="radio"] {
+    accent-color: var(--color-accent);
+}
+
+input::placeholder, textarea::placeholder {
+    color: var(--color-muted);
+}
+
+[aria-invalid="true"] {
+    border-color: var(--color-error) !important;
+}
+
+.filter-btn[aria-pressed="true"] {
+    color: white;
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+}
+
+.skip-link {
+    position: absolute;
+    z-index: 50;
+    left: 1rem;
+    top: -5rem;
+    background: white;
+    color: var(--color-deep);
+    padding: .75rem;
+}
+
+.skip-link:focus {
+    top: .5rem;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+:focus-visible {
+    outline: 2px solid #235fca;
+    outline-offset: 3px;
+}
+
+/* The blue palette keeps the MID identity, but adds a fresher final-project look. */
+
+.site-header {
+    box-shadow: 0 2px 12px #0f172a24;
+    border-bottom: 1px solid #ffffff16;
+}
+
+.nav-link {
+    color: #cbd5e1;
+    position: relative;
+}
+
+.nav-link.nav-active {
+    color: #fff;
+}
+
+.nav-link.nav-active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #60a5fa;
+}
+
+.hero, .page-band {
+    background: linear-gradient(120deg, #0f172a 0%, #1d4f8f 55%, #2563eb 100%);
+}
+
+.hero {
+    border-bottom: 4px solid #3b82f6;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: auto -60px -70px auto;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,255,255,.18), rgba(255,255,255,0) 70%);
+}
+
+.display-name {
+    line-height: 1.13;
+    letter-spacing: -.035em;
+}
+
+.hero-outline {
+    border: 1px solid #93c5fd;
+    color: #dbeafe;
+}
+
+.hero-outline:hover {
+    background: #ffffff17;
+    color: white;
+}
+
+/* Profile ID card: the strap and card share a fixed pivot. */
+
+.photo-hanger {
+    --card-width: clamp(230px, 52vw, 300px);
+    height: calc(var(--card-width) * 1.3334 + 140px);
+    perspective: 950px;
+}
+
+.lanyard-pin {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    z-index: 2;
+    width: 17px;
+    height: 17px;
+    transform: translateX(-50%);
+    background: #b4c6d9;
+    border: 3px solid #536780;
+    border-radius: 50%;
+    box-shadow: 0 3px 6px #02061799;
+}
+
+.lanyard-swing {
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    width: var(--card-width);
+    margin-left: calc(var(--card-width) / -2);
+    transform-origin: center top;
+    transform: rotate(-3deg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.lanyard-strap {
+    width: 24px;
+    height: 94px;
+    background: #14243d;
+    border-inline: 2px solid #6385ae;
+    border-radius: 3px;
+    box-shadow: 2px 4px 6px #02061766;
+    display: grid;
+    place-items: center;
+}
+
+.lanyard-strap span {
+    writing-mode: vertical-rl;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #dbeafe;
+    font-weight: 700;
+}
+
+.lanyard-clip {
+    width: 17px;
+    height: 25px;
+    margin-top: -2px;
+    margin-bottom: -8px;
+    z-index: 2;
+    border: 4px solid #aab9ca;
+    border-radius: 7px;
+    box-shadow: 0 2px 3px #02061766;
+    background: #34445b;
+}
+
+.profile-card {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    padding: 0;
+    border: 0;
+    background: none;
+    text-align: left;
+    transform-style: preserve-3d;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.profile-card:active {
+    cursor: grabbing;
+}
+
+.profile-card:focus-visible {
+    outline-color: #93c5fd;
+    border-radius: 12px;
+}
+
+.card-face {
+    position: absolute;
+    inset: 0;
+    padding: 15px 12px 12px;
+    border: 1px solid #7399c8;
+    border-radius: 12px;
+    box-shadow: 0 18px 35px #02061788;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+.card-front {
+    background: #f8fafc;
+    color: #14243d;
+}
+
+.card-back {
+    background: linear-gradient(155deg,#102745,#24518a);
+    color: #fff;
+    transform: rotateY(180deg);
+}
+
+.card-slot {
+    position: absolute;
+    top: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 26px;
+    height: 5px;
+    border-radius: 4px;
+    background: #536780;
+}
+
+.card-label {
+    margin: 4px 0 8px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.card-front img {
+    flex: 1;
+    min-height: 0;
+    border-radius: 6px;
+    object-position: center 35%;
+    pointer-events: none;
+}
+
+.card-name {
+    font-size: clamp(12px, 3vw, 15px);
+    font-weight: 750;
+    margin-top: 9px;
+    text-align: center;
+}
+
+.card-role {
+    font-size: 10px;
+    text-align: center;
+    opacity: .8;
+}
+
+.photo-hint {
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    right: 0;
+}
+
+@media (max-width: 767px) {
+    .photo-hanger {
+        height: calc(var(--card-width) * 1.3334 + 126px);
+    }
+    .lanyard-strap {
+        height: 80px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .lanyard-swing {
+        transform: none;
+    }
+}
+
+.page-band {
+    margin-bottom: 32px;
+}
+
+.page-band h1 {
+    color: white;
+}
+
+.page-band p {
+    color: #dbeafe;
+}
+
+.page-band .eyebrow {
+    color: #93c5fd;
+}
+
+.work-card, .interest-card {
+    box-shadow: 0 3px 14px #0f172a09;
+}
+
+.work-card:hover, .interest-card:hover {
+    transform: translateY(-3px);
+    border-color: #93b8f3;
+    box-shadow: 0 8px 20px #0f172a12;
+}
+
+.project-image {
+    background: var(--color-soft);
+}
+
+.site-footer a:hover {
+    color: white;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.footer-bottom {
+    border-color: #ffffff30;
+}
+
+@media (max-width: 1023px) {
+    .site-nav {
+        padding: 4px 0 8px;
+    }
+    .nav-link.nav-active::after {
+        right: auto;
+        width: 28px;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-copy {
+        text-align: center;
+    }
+    .hero-copy > div {
+        justify-content: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+        transition: none !important;
+    }
+    .work-card:hover, .interest-card:hover {
+        transform: none;
+    }
+}
+
+/* Personal wordmark and card back. */
+
+.brand-mark {
+    display: inline-block;
+    font-size: 1.65rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -.065em;
+    color: white;
+    font-style: italic;
+    transition: color .2s ease;
+}
+
+.brand-mark span {
+    color: #93c5fd;
+}
+
+.brand-mark:hover {
+    color: #dbeafe;
+}
+
+.hero-copy p.text-lg {
+    color: #eaf3ff;
+}
+
+.hero-copy .text-sky-pale {
+    color: #d7e8ff;
+}
+
+.card-back {
+    justify-content: center;
+}
+
+.card-back-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-simple-name {
+    font-size: clamp(2rem, 8vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -.06em;
+    line-height: 1.15;
+}
+
+.card-simple-name span {
+    color: #93c5fd;
+}
+
+.card-back .card-name {
+    margin-top: .45rem;
+    font-size: 1rem;
+    font-weight: 400;
+    color: #dbeafe;
+}
+
+.photo-hint {
+    bottom: -16px;
+}
+
+.page-band {
+    box-shadow: inset 0 -1px 0 rgba(255,255,255,.08);
+}
+
+.page-band p, .page-band .eyebrow {
+    color: #dbeafe;
+}
+
+@media (max-width: 767px) {
+    .brand-mark {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <meta content="Meidy Kusdianto — Information Systems student and personal portfolio." name="description"/>
+        <title>Contact | Meidy Kusdianto</title>
+        <link href="assets/images/favicon.svg" rel="icon" type="image/svg+xml"/>
+        <link href="assets/css/tailwind.css" rel="stylesheet"/>
+        <link href="assets/css/style.css" rel="stylesheet"/>
+        <script defer="" src="assets/js/main.js"></script>
+    </head>
+    <body class="flex min-h-screen flex-col bg-surface text-ink antialiased">
+        <a class="skip-link" href="#main">Skip to content</a>
+        <header class="site-header sticky top-0 z-30 bg-deep text-white">
+            <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8">
+                <a aria-label="Meiii, home" class="brand-mark" href="index.html">Me<span>iii</span>.</a>
+                <button
+                    aria-controls="nav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                    class="rounded-md border border-sky-light p-2 lg:hidden"
+                    id="menu-toggle"
+                    type="button"
+                >
+                    <svg aria-hidden="true" fill="none" height="24" viewbox="0 0 24 24" width="24">
+                        <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+                    </svg>
+                </button>
+                <nav
+                    aria-label="Main navigation"
+                    class="site-nav hidden w-full flex-col gap-3 lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-6"
+                    id="nav"
+                >
+                    <a class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light" href="index.html">Home</a>
+                    <a class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light" href="about.html">About Me</a>
+                    <a
+                        class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light"
+                        href="portfolio.html"
+                    >
+                        Portfolio
+                    </a>
+                    <a class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light" href="grade.html">Grades</a>
+                    <a
+                        class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light"
+                        href="registration.html"
+                    >
+                        Registration
+                    </a>
+                    <a
+                        class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light"
+                        href="myHoliday.html"
+                    >
+                        My Holiday
+                    </a>
+                    <a
+                        aria-current="page"
+                        class="nav-link py-2 text-sm font-semibold transition hover:text-sky-light nav-active"
+                        href="contact.html"
+                    >
+                        Contact
+                    </a>
+                </nav>
+            </div>
+        </header>
+        <main class="flex-1" id="main">
+            <div class="page-band">
+                <section class="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-12 page-intro">
+                    <p class="mb-3 text-xs font-bold uppercase tracking-[.2em] text-accent eyebrow">Get in touch</p>
+                    <h1 class="text-4xl font-bold tracking-tight text-deep sm:text-5xl">Contact</h1>
+                </section>
+            </div>
+            <section class="mx-auto max-w-6xl px-5 sm:px-8 grid items-start gap-6 md:grid-cols-2">
+                <div class="rounded-xl border border-line bg-panel p-6 shadow-sm">
+                    <h2 class="text-xl font-bold">Find me online</h2>
+                    <div class="mt-5 space-y-3">
+                        <a
+                            class="flex items-center gap-4 rounded-xl border border-line p-4 transition hover:border-accent hover:bg-accent-soft"
+                            href="mailto:2582028@unai.edu"
+                        >
+                            <img alt="" class="h-8 w-8 object-contain" src="assets/images/icon-mail.png"/>
+<span>
+<span class="block text-sm font-bold">
+         Email
+        </span>
+<span class="block break-all text-sm text-secondary">
+         2582028@unai.edu
+        </span>
+</span>
+                        </a>
+                        <a
+                            class="flex items-center gap-4 rounded-xl border border-line p-4 transition hover:border-accent hover:bg-accent-soft"
+                            href="https://www.instagram.com/meidyy_dyy/"
+                            rel="noopener noreferrer"
+                            target="_blank"
+                        >
+                            <img alt="" class="h-8 w-8 object-contain" src="assets/images/icon-instagram.png"/>
+<span>
+<span class="block text-sm font-bold">
+         Instagram
+        </span>
+<span class="block break-all text-sm text-secondary">
+         @meidyy_dyy
+        </span>
+</span>
+                        </a>
+                        <a
+                            class="flex items-center gap-4 rounded-xl border border-line p-4 transition hover:border-accent hover:bg-accent-soft"
+                            href="https://github.com/2582028-Meidy"
+                            rel="noopener noreferrer"
+                            target="_blank"
+                        >
+                            <img alt="" class="h-8 w-8 object-contain" src="assets/images/logo-github.png"/>
+<span>
+<span class="block text-sm font-bold">
+         GitHub
+        </span>
+<span class="block break-all text-sm text-secondary">
+         2582028-Meidy
+        </span>
+</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="rounded-xl border border-line bg-panel p-6 shadow-sm">
+                    <h2 class="text-xl font-bold">Send a message</h2>
+                    <p class="mt-2 text-sm text-secondary">This form opens your email app with a ready message draft.</p>
+                    <form class="mt-5 space-y-4" id="contact-form">
+                        <div>
+                            <label class="block text-sm font-semibold text-ink" for="contact-name">Name</label>
+                            <input
+                                aria-describedby="contact-name-error"
+                                class="mt-2 w-full rounded-xl border border-line-strong bg-panel px-3.5 py-3 text-sm text-deep outline-none transition focus:border-accent focus:ring-2 focus:ring-accent-soft"
+                                id="contact-name"
+                                minlength="2"
+                                name="contact-name"
+                                placeholder="Your name"
+                                required=""
+                                type="text"
+                            />
+                            <p aria-live="polite" class="mt-1 text-xs text-error" id="contact-name-error"></p>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-ink" for="contact-email">Email</label>
+                            <input
+                                aria-describedby="contact-email-error"
+                                class="mt-2 w-full rounded-xl border border-line-strong bg-panel px-3.5 py-3 text-sm text-deep outline-none transition focus:border-accent focus:ring-2 focus:ring-accent-soft"
+                                id="contact-email"
+                                name="contact-email"
+                                placeholder="Your email"
+                                required=""
+                                type="email"
+                            />
+                            <p aria-live="polite" class="mt-1 text-xs text-error" id="contact-email-error"></p>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-ink" for="contact-subject">Subject</label>
+                            <input
+                                aria-describedby="contact-subject-error"
+                                class="mt-2 w-full rounded-xl border border-line-strong bg-panel px-3.5 py-3 text-sm text-deep outline-none transition focus:border-accent focus:ring-2 focus:ring-accent-soft"
+                                id="contact-subject"
+                                minlength="3"
+                                name="contact-subject"
+                                placeholder="What is it about?"
+                                required=""
+                                type="text"
+                            />
+                            <p aria-live="polite" class="mt-1 text-xs text-error" id="contact-subject-error"></p>
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold" for="message">Message</label>
+                            <textarea class="mt-2 w-full rounded-xl border border-line-strong bg-panel px-3.5 py-3 text-sm text-deep outline-none transition focus:border-accent focus:ring-2 focus:ring-accent-soft" id="message" minlength="10" placeholder="Write your message" required="" rows="5"></textarea>
+                        </div>
+                        <button
+                            class="inline-flex items-center justify-center rounded-xl bg-accent px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                            type="submit"
+                        >
+                            Open email draft
+                        </button>
+                    </form>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer mt-12 bg-deep text-white">
+            <div class="mx-auto max-w-6xl px-5 py-7 text-center sm:px-8">
+                <p class="text-xs text-sky-pale">© <span id="year">2026</span> Meidy Kusdianto</p>
+            </div>
+        </footer>
+    </body>
+</html>
